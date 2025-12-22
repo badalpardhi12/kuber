@@ -1,0 +1,26 @@
+Metadata-Version: 2.4
+Name: kuber
+Version: 0.1.0
+Summary: Kuber algorithmic trading platform
+Author: Kuber
+License: Proprietary
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: alpaca-py>=0.43.0
+Requires-Dist: numpy>=2.0.0
+Requires-Dist: pandas>=2.3.0
+Requires-Dist: pydantic>=2.12.0
+Requires-Dist: pydantic-settings>=2.11.0
+Requires-Dist: python-dateutil>=2.9.0
+Requires-Dist: requests>=2.32.0
+Requires-Dist: rich>=14.2.0
+Requires-Dist: scipy>=1.13.0
+Requires-Dist: typer>=0.20.0
+Requires-Dist: yfinance>=0.2.66
+Requires-Dist: urllib3<2
+Provides-Extra: dev
+Requires-Dist: pytest>=8.2.0; extra == "dev"
+
+# Kuber
+
+Kuber is an algorithmic trading platform for US equities and options, built around a hybrid long-term and short-term strategy. This repository contains the core engine, data providers, strategy logic, risk management, execution adapters, and backtesting tools.

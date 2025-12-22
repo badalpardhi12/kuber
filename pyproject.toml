@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kuber"
+version = "0.1.0"
+description = "Kuber algorithmic trading platform"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "Proprietary"}
+authors = [{name = "Kuber"}]
+dependencies = [
+  "alpaca-py>=0.43.0",
+  "numpy>=2.0.0",
+  "pandas>=2.3.0",
+  "pydantic>=2.12.0",
+  "pydantic-settings>=2.11.0",
+  "python-dateutil>=2.9.0",
+  "requests>=2.32.0",
+  "rich>=14.2.0",
+  "scipy>=1.13.0",
+  "typer>=0.20.0",
+  "yfinance>=0.2.66",
+  "urllib3<2",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.2.0",
+]
+
+[project.scripts]
+kuber = "kuber.cli:app"
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
